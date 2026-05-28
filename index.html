@@ -82,10 +82,11 @@
     }
 
     .hero-team-name {
-      font-size: 28px;
+      font-size: clamp(20px, 6vw, 28px);
       font-weight: 900;
       letter-spacing: -1px;
       line-height: 1;
+      white-space: nowrap;
       background: linear-gradient(180deg, #fff 60%, #8899bb);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -94,7 +95,7 @@
 
     .hero-team-city {
       font-size: 9px;
-      color: #5a6a8a;
+      color: #8899bb;
       letter-spacing: 2px;
       text-transform: uppercase;
       margin-top: 4px;
