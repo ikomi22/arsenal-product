@@ -1,0 +1,81 @@
+<h2>What does the top of the page look like?</h2>
+<p class="subtitle">This is what loads first. For a portfolio piece it sets the tone; for the user at the party it should get out of the way fast.</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#fff;padding:20px;border-bottom:1px solid #eee;">
+      <div style="max-width:320px;margin:0 auto;">
+        <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#aaa;margin-bottom:4px;">Watch Party</div>
+        <div style="font-size:26px;font-weight:800;color:#111;margin-bottom:20px;line-height:1.1;">Survival Cards</div>
+        <!-- First accordion item open -->
+        <div style="border:1.5px solid #111;border-radius:10px;overflow:hidden;">
+          <div style="padding:12px 14px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:10px;color:#aaa;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px;">Cards &amp; bookings</div>
+              <div style="font-size:13px;font-weight:700;color:#111;">Yellow card / Red card</div>
+            </div>
+            <span style="font-size:14px;color:#111;">▴</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Title only, straight to cards</h3>
+      <p>Minimal header: "Watch Party / Survival Cards" then immediately into the accordion. Zero friction. The user opened this because they need help right now — get out of the way.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#fff;padding:20px;border-bottom:1px solid #eee;">
+      <div style="max-width:320px;margin:0 auto;">
+        <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#aaa;margin-bottom:4px;">Watch Party</div>
+        <div style="font-size:26px;font-weight:800;color:#111;margin-bottom:8px;line-height:1.1;">Survival Cards</div>
+        <div style="background:#f5f5f5;border-radius:8px;padding:10px 12px;margin-bottom:16px;">
+          <div style="font-size:13px;color:#555;line-height:1.5;">You're watching a match and something happened. Tap a topic below to understand it.</div>
+        </div>
+        <div style="border:1.5px solid #111;border-radius:10px;overflow:hidden;">
+          <div style="padding:12px 14px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:10px;color:#aaa;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px;">Cards &amp; bookings</div>
+              <div style="font-size:13px;font-weight:700;color:#111;">Yellow card / Red card</div>
+            </div>
+            <span style="font-size:14px;color:#111;">▴</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Title + one-line instruction</h3>
+      <p>Adds a brief sentence orienting the user ("something happened — tap a topic"). Slightly warmer and clearer for a first-time visitor. Still minimal.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#fff;padding:20px;border-bottom:1px solid #eee;">
+      <div style="max-width:320px;margin:0 auto;">
+        <div style="background:#111;border-radius:12px;padding:18px;margin-bottom:14px;color:#fff;">
+          <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#888;margin-bottom:4px;">Champions League Final · 30 May 2026</div>
+          <div style="font-size:24px;font-weight:800;margin-bottom:6px;line-height:1.1;">Watch Party<br>Survival Cards</div>
+          <div style="font-size:12px;color:#aaa;line-height:1.5;">Something just happened on the pitch. Tap the topic that matches — plain-language explanations, no football knowledge needed.</div>
+        </div>
+        <div style="border:1.5px solid #111;border-radius:10px;overflow:hidden;">
+          <div style="padding:12px 14px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:10px;color:#aaa;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px;">Cards &amp; bookings</div>
+              <div style="font-size:13px;font-weight:700;color:#111;">Yellow card / Red card</div>
+            </div>
+            <span style="font-size:14px;color:#111;">▴</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Hero panel with event context</h3>
+      <p>Dark hero panel with the event name, date, and a full description. Looks great as a portfolio artifact and sets context for a reviewer reading it cold. Slightly more to scroll past during the match.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:24px;">Think about both audiences: the person at the party <em>and</em> a portfolio reviewer seeing it cold.</p>

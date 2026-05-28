@@ -1,0 +1,102 @@
+<h2>How do users move through the 5 cards?</h2>
+<p class="subtitle">This shapes whether the page feels like a reference (scroll to find what you need) or a guide (move through it in order).</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#fff;padding:20px;border-bottom:1px solid #eee;">
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div style="border:1.5px solid #111;border-radius:10px;padding:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;">
+            <span style="font-size:11px;color:#aaa;letter-spacing:2px;text-transform:uppercase;">Cards &amp; bookings</span>
+            <span style="background:#f5e642;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;color:#111;">Warning</span>
+          </div>
+          <div style="font-size:14px;font-weight:700;color:#111;margin-bottom:4px;">The referee just booked a player.</div>
+          <div style="font-size:12px;color:#555;line-height:1.5;">A booking is a formal warning. One more and they're off.</div>
+        </div>
+        <div style="border:1.5px solid #ddd;border-radius:10px;padding:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;">
+            <span style="font-size:11px;color:#aaa;letter-spacing:2px;text-transform:uppercase;">Fouls</span>
+            <span style="background:#eee;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;color:#777;">Contact</span>
+          </div>
+          <div style="font-size:13px;color:#999;">Why location changes everything...</div>
+        </div>
+        <div style="border:1.5px solid #ddd;border-radius:10px;padding:14px;">
+          <div style="font-size:11px;color:#bbb;letter-spacing:2px;text-transform:uppercase;">Player down</div>
+          <div style="font-size:12px;color:#ccc;margin-top:4px;">Scroll to see more →</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Scroll-through (all visible)</h3>
+      <p>All 5 cards stacked on the page. Scroll to browse. Best as a reference — user spots what's happening, scrolls to find it. Fastest to navigate mid-match. Works like a cheat sheet.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#fff;padding:20px;border-bottom:1px solid #eee;">
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="border:1.5px solid #111;border-radius:10px;overflow:hidden;">
+          <div style="padding:14px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;">
+            <div>
+              <div style="font-size:11px;color:#aaa;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px;">Cards &amp; bookings</div>
+              <div style="font-size:14px;font-weight:700;color:#111;">Yellow card / Red card</div>
+            </div>
+            <span style="font-size:18px;color:#111;">▴</span>
+          </div>
+          <div style="border-top:1px solid #eee;padding:14px;background:#fafafa;">
+            <span style="background:#f5e642;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;color:#111;margin-bottom:8px;display:inline-block;">Warning</span>
+            <div style="font-size:13px;color:#444;line-height:1.6;">A booking is a formal warning. One more and they're off — so the room is tense because this player is now one mistake from wrecking their team's match.</div>
+          </div>
+        </div>
+        <div style="border:1.5px solid #ddd;border-radius:10px;padding:14px;display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div style="font-size:11px;color:#bbb;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px;">Fouls</div>
+            <div style="font-size:13px;color:#999;">Why location changes everything</div>
+          </div>
+          <span style="font-size:18px;color:#ccc;">▾</span>
+        </div>
+        <div style="border:1.5px solid #ddd;border-radius:10px;padding:14px;display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div style="font-size:11px;color:#bbb;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px;">Player down</div>
+            <div style="font-size:13px;color:#999;">When play stops for injury</div>
+          </div>
+          <span style="font-size:18px;color:#ccc;">▾</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Accordion (tap to expand)</h3>
+      <p>Card titles always visible, tap to read more. Compact, scannable — user sees all 5 topics at once and taps the one that just happened. Slightly more interactive but still instant to navigate.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#fff;padding:20px;border-bottom:1px solid #eee;">
+      <div style="border:1.5px solid #111;border-radius:10px;padding:16px;position:relative;">
+        <div style="font-size:11px;color:#aaa;letter-spacing:2px;text-transform:uppercase;margin-bottom:4px;">1 of 5 · Cards &amp; bookings</div>
+        <span style="background:#f5e642;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;color:#111;margin-bottom:10px;display:inline-block;">Warning</span>
+        <div style="font-size:16px;font-weight:700;color:#111;margin-bottom:8px;">The referee just booked a player.</div>
+        <div style="font-size:13px;color:#555;line-height:1.6;margin-bottom:16px;">A booking is a formal warning. One more and they're off — so the room is tense because this player is now one mistake from wrecking their team's match.</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <button style="border:1px solid #ddd;background:#fff;padding:8px 14px;border-radius:8px;font-size:12px;color:#999;cursor:pointer;">← Prev</button>
+          <div style="display:flex;gap:5px;">
+            <span style="width:8px;height:8px;background:#111;border-radius:50%;display:inline-block;"></span>
+            <span style="width:8px;height:8px;background:#ddd;border-radius:50%;display:inline-block;"></span>
+            <span style="width:8px;height:8px;background:#ddd;border-radius:50%;display:inline-block;"></span>
+            <span style="width:8px;height:8px;background:#ddd;border-radius:50%;display:inline-block;"></span>
+            <span style="width:8px;height:8px;background:#ddd;border-radius:50%;display:inline-block;"></span>
+          </div>
+          <button style="border:none;background:#111;color:#fff;padding:8px 14px;border-radius:8px;font-size:12px;cursor:pointer;">Next →</button>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — One card at a time</h3>
+      <p>Shows one card with prev/next navigation. Focused, no clutter, feels polished. But harder to jump directly to what just happened on the pitch — user has to step through to find it.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:24px;">At a real watch party, what does the user actually do — scroll to find it, or tap through?</p>
