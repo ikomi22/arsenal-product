@@ -370,5 +370,21 @@
     </div>
 
   </div>
+  <script>
+    const headers = document.querySelectorAll('.accordion-header');
+
+    headers.forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.closest('.accordion-item');
+        const isOpen = item.classList.contains('open');
+
+        // close all
+        document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('open'));
+
+        // open this one if it was closed
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
 </body>
 </html>
