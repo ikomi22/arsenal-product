@@ -179,30 +179,28 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    .accordion-header-text {}
-
     .accordion-topic {
       font-size: 9px;
-      color: #aaa;
+      color: #ccc;
       letter-spacing: 2px;
       text-transform: uppercase;
       margin-bottom: 3px;
     }
 
     .accordion-title {
+      font-size: 13px;
+      font-weight: 500;
+      color: #999;
+    }
+
+    .accordion-item.open .accordion-title {
       font-size: 14px;
       font-weight: 700;
       color: #111;
     }
 
-    .accordion-item:not(.open) .accordion-title {
-      color: #999;
-      font-weight: 500;
-      font-size: 13px;
-    }
-
-    .accordion-item:not(.open) .accordion-topic {
-      color: #ccc;
+    .accordion-item.open .accordion-topic {
+      color: #aaa;
     }
 
     .accordion-chevron {
@@ -229,6 +227,7 @@
       display: block;
     }
 
+    /* populated in Task 4 */
     .tags {
       display: flex;
       gap: 6px;
